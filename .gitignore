@@ -1,0 +1,18 @@
+# Server configuration (contains passwords)
+configs/main.cfg
+
+# Runtime directories
+keys/
+profiles/
+mods/
+servermods/
+
+# Environment file (contains sensitive settings)
+.env
+
+# Log files
+*.log
+*.rpt
+
+# Misc scripts (development/debugging only)
+misc/
