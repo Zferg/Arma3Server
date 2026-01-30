@@ -1,6 +1,8 @@
 # Parse Arma 3 Preset HTML and find mods in !Workshop folder
 # This script reads the preset HTML file and returns paths to mods in the !Workshop folder
 
+# TODO: Improve matching logic to handle more edge cases
+# TODO: Change preset file to an input parameter
 param(
     [string]$PresetFile = "servermods\Arma 3 Preset AntistasiUltimate.html",
     [string]$WorkshopPath = "..\!Workshop"

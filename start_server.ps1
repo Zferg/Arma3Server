@@ -1,6 +1,7 @@
 # Arma 3 Dedicated Server Launcher
 # This script starts an Arma 3 dedicated server on Windows
 
+# TODO: Add option to add or remove CDLC instead of having them all hardcoded by default
 param(
     [string]$ConfigName = "main.cfg",
     [string]$ProfileName = "main",
